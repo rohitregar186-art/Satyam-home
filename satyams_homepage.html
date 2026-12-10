@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827"><title>Satyam's Homepage</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f7f8fc;background:radial-gradient(circle at 15% 10%,#253c60 0,transparent 35%),linear-gradient(135deg,#0b1220,#18243a);display:flex;align-items:center;justify-content:center;padding:24px}.wrap{width:min(760px,100%);text-align:center}.eyebrow{color:#a9bddb;letter-spacing:.18em;text-transform:uppercase;font-size:12px}.clock{font-size:clamp(52px,12vw,88px);font-weight:650;letter-spacing:-.06em;margin:8px 0 0}.date{color:#c4d0e2;margin:0 0 28px}.search{display:flex;gap:8px;background:#fff;color:#172033;border-radius:18px;padding:8px;box-shadow:0 14px 40px #0005}.search input{flex:1;min-width:0;border:0;outline:0;padding:12px;font-size:16px;background:transparent;color:#172033}.search button{border:0;border-radius:12px;background:#263f65;color:white;padding:0 18px;font-size:15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.tile{color:#f7f8fc;text-decoration:none;background:#ffffff12;border:1px solid #ffffff20;border-radius:16px;padding:18px 10px;backdrop-filter:blur(10px);transition:.2s}.tile:hover{background:#ffffff22;transform:translateY(-2px)}.emoji{font-size:25px;display:block;margin-bottom:7px}.tile small{color:#c4d0e2}.note{color:#8799b5;font-size:12px;margin-top:28px}@media(max-width:430px){.grid{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body><main class="wrap">
+<div class="eyebrow">Welcome to</div><h1 style="font-size:clamp(28px,6vw,42px);margin:5px 0">Satyam's Homepage</h1>
+<div class="clock" id="clock">--:--</div><p class="date" id="date">Loading date…</p>
+<form class="search" action="https://www.google.com/search" method="get"><input name="q" aria-label="Search Google" placeholder="Search Google or type a URL…" autocomplete="off"><button type="submit">Search</button></form>
+<section class="grid" aria-label="Quick links">
+<a class="tile" href="https://www.youtube.com"><span class="emoji">▶️</span>YouTube<small><br>Videos</small></a>
+<a class="tile" href="https://www.instagram.com"><span class="emoji">📷</span>Instagram<small><br>Social</small></a>
+<a class="tile" href="https://mail.google.com"><span class="emoji">✉️</span>Gmail<small><br>Email</small></a>
+<a class="tile" href="https://www.wikipedia.org"><span class="emoji">📚</span>Wikipedia<small><br>Learn</small></a>
+<a class="tile" href="https://www.google.com/maps"><span class="emoji">📍</span>Maps<small><br>Explore</small></a>
+<a class="tile" href="https://drive.google.com"><span class="emoji">☁️</span>Drive<small><br>Files</small></a>
+</section><p class="note">A simple space for your everyday browsing.</p>
+</main><script>
+function update(){const n=new Date();document.getElementById('clock').textContent=n.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});document.getElementById('date').textContent=n.toLocaleDateString([], {weekday:'long',day:'numeric',month:'long',year:'numeric'});}update();setInterval(update,1000);
+</script></body></html>
